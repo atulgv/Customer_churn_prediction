@@ -284,7 +284,7 @@ Bank_Customer_Churn_Prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/atulgv/Bank_Customer_Churn_Prediction.git
+git clone https://github.com/atulgv/Customer_Churn_Prediction.git
 
 cd Bank_Customer_Churn_Prediction
 ```
